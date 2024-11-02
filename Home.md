@@ -38,4 +38,4 @@ Contributions to the project are welcome! If you have ideas for new features or 
 - Inspired by the vibrant culture of Los Angeles and classic driving games.
 
 ## License
-This project is open-source and available for anyone to use or modify under the [MIT License](LICENSE).
+This project is open-source and available for anyone to use or modify under the [MIT License](https://github.com/joegeorge022/Los-Angeles-Drive/blob/main/LICENSE).
